@@ -65,10 +65,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             </div>
             <button type="submit" class="btn btn-primary btn-block">Sign In</button>
         </form>
-
+        <div class="login-footer" style="margin-top: 15px; text-align: center;">
+            <p>New student? <a href="<?= base_url('register.php') ?>">Register as a new student</a></p>
+        </div>
         <div class="login-hint">
-            Default admin: <code>admin@hostel.com</code> / <code>admin123</code><br>
-            Student accounts are created by the admin.
+            Default admin: <code>admin@hostel.com</code> / <code>admin</code><br>
         </div>
     </div>
 </div>
