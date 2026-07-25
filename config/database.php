@@ -6,7 +6,7 @@
 
 define('DB_HOST', 'localhost');
 define('DB_USER', 'root');
-define('DB_PASS', '');
+define('DB_PASS', 'Medz@2004');
 define('DB_NAME', 'hostel_management');
 
 // ============================================================
@@ -43,6 +43,6 @@ function init_session() {
 // ============================================================
 function base_url($path = '') {
     // Adjust this if the app is in a subfolder
-    $base = '/hostel_management';
+    $base = '';
     return $base . '/' . ltrim($path, '/');
 }
